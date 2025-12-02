@@ -1,0 +1,191 @@
+/* CSS FILE FOR ALL PAGES*/
+
+@font-face {        /* BACKUP HEADER FONT */ 
+    font-family: "Ballet";
+    src: url(font/Ballet_60pt-Regular.ttf);
+}
+
+@font-face {        /* BACKUP BODY FONT */
+    font-family: "Ballet3";
+    src: url(font/Ballet_28pt-Regular.ttf);
+}
+@font-face {        /* FOOTER FONT */
+    font-family: "ballet2";  
+    src: url(font/Ballet_24pt-Regular.ttf);
+}
+
+@font-face {        /* HEADER FONT */
+    font-family: "Ewert";
+    src: url(font/Ewert-Regular.ttf);
+}
+
+@font-face {        /* BODY FONT */
+    font-family: "Aladin";
+    src: url(font/Aladin-Regular.ttf);
+}
+html {      /* OVERALL DISPLAY */
+    background: black;
+    padding: 20px;
+}
+
+header {        /* MAIN HEADER */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3px;
+    color: darkred;
+    font-family: "Ewert";
+    font-size: 35px;
+}
+
+h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1px;
+    margin: 5%;
+}
+
+
+.navbar {       /* NAV DISPLAY */
+    background-color: green;
+    padding: 1px;
+}
+
+.navbar ul {        /* NAV DISPLAY */
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 300px;  /* space between each item */
+}
+
+.navbar ul li a {       /* NAV DISPLAY */
+
+    color: whitesmoke;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 15px;
+
+}
+
+.navbar ul li a:hover {        /* HOVER STATE OF NAVIGATION */
+    background-color: red;
+    border-radius: 10px;
+}
+
+.container{         /* ENCAPSULATING DIV FOR THE HOMEPAGE */
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-evenly;
+}
+
+.container1 {           /* ABOUT US AND MENU CONTAINER */
+    padding: 10px;
+    margin: 10px;
+    border-radius: 15px;
+    background-color: seagreen;
+    color: whitesmoke;
+    
+}
+
+.container2 {          /* STORE AVAILABILITY CONTAINER */
+    padding: 40px;
+    margin: 1px;
+    border-radius: 20px;
+    background-color: darkred;
+    color: whitesmoke;
+}
+
+footer {        /* BOTTOM OF THE PAGE */
+    padding: 1px;
+    background-color: limegreen;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   font-family: "ballet2";
+}
+
+fieldset {
+    color: whitesmoke;
+}
+
+.grid {      /* MENU CONTAINER */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns with equal width */
+    gap: 10px;
+    padding: 20px;
+}
+
+.box {         /* EACH CONTAINER OF MENU IMAGE */
+    background: greenyellow;
+    padding: 20px;
+    border: 2px;
+}
+
+h1 {
+    color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1px;
+    margin: 5%;
+}
+
+body {
+    font-family: "Aladin";
+}
+
+.orderbox{   /* CLASS FOT THE OREDR NOW BOX (OREDRBOX) */
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+input, select {     /* INLINE ELEMENT OF THE LABEL ELEMENT */
+    padding: 10px;
+    border: 1px solid #5ab519;
+    border-radius: 15px;
+    font-size: 14px;
+}
+
+input:focus, select:focus {
+    border-color: darkgreen;
+    outline: none;
+}
+
+button {        /* FORM SUBMITINN BUTTON STYLE */
+    margin-top: 15px;
+    padding: 12px;
+    background: darkred;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {    /* THE HOVER OF THE SUBMIT BOTTON IN THE FORM SECTION */
+    background: darkgreen;
+}
+
+a:hover {      /* HOVER FOR THE LINKS */
+    background: darkgreen;
+}
+
+.us {           /* USE OF SPAN IN THE ABOUT US PARAGRAPH */
+     padding: 5px;
+    margin: 10px;
+    border-radius: 5px;
+    background-color: darkred;
+    color: whitesmoke;
+}
+
+.start {    /* MENU PARAGRAPH */
+    text-align: center;
+}
+
